@@ -5,8 +5,8 @@
 
   <Mededeling marquee="0" datumvan="2026-12-6" datumtot="2027-01-31"
             tekst="Zaterdag 30 januari - Algemene Leden JaarVergadering #\n# Locatie: Cafe de Sport #\n# Aanvang: 16:00 uur
+              &lt;div align=&quot;center&quot; style=&quot;font-size: 20px; padding-top: 15px; padding-left: 10px;&quot; &gt; &lt;a class=&quot;ablue&quot; title=&quot;Jaaroverzicht IVO Veteranen 2026 downloaden&quot; href=&quot;Files/Jaaroverzichten/IVOveteranen2026.pdf&quot; target=&quot;_blank&quot;&gt;Jaaroverzicht IVO Veteranen 2026&lt;/a&gt;&lt;/div&gt;
               " />
-  <!--&lt;div align=&quot;center&quot; style=&quot;font-size: 20px; padding-top: 15px; padding-left: 10px;&quot; &gt; &lt;a class=&quot;ablue&quot; title=&quot;Jaaroverzicht IVO Veteranen 2025 downloaden&quot; href=&quot;Files/Jaaroverzichten/IVOveteranen2025.pdf&quot; target=&quot;_blank&quot;&gt;Jaaroverzicht IVO Veteranen 2026&lt;/a&gt;&lt;/div&gt;-->
 
   <Mededeling marquee="1" datumvan="2027-01-06" datumtot="2027-01-31"
               tekst="Zaterdag 30 januari 2027 - Algemene Leden Jaarvergadering IVO Veteranen" />
